@@ -1,5 +1,7 @@
 # Hey there !
 
+## Manual
+
 Want to try this extension before everyone ? Follow these steps to install the extension.
 
 * Clone this repository
@@ -21,3 +23,9 @@ Want to try this extension before everyone ? Follow these steps to install the e
 
 * [Go to `about:debugging` and click "Load Temporary Add-on"](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)
 * Load the `manifest.json` file
+
+## Automatic
+
+You can now use `gulp` by installing devel deps.
+
+It will generate a zip, an xpi and a crx (if a privateKey is specified) file
